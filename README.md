@@ -1,3 +1,14 @@
+> **CultureReset fork of [frappe/press](https://github.com/frappe/press).** Full service cloud hosting for the Frappe stack - powers Frappe Cloud.
+>
+> - **Why it is here:** Saved for reference.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/frappe/press).
+>
+> The upstream README follows unchanged.
+
+---
+
 <div align="center" markdown="1">
 
 <img src="https://frappe.io/files/cloud9c3ae6.png" alt="Press logo" width="80"/>
