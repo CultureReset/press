@@ -1,11 +1,23 @@
-> **CultureReset fork of [frappe/press](https://github.com/frappe/press).** Full service cloud hosting for the Frappe stack - powers Frappe Cloud.
->
-> - **Why it is here:** Saved for reference.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/frappe/press).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[frappe/press](https://github.com/frappe/press)** (default branch `develop`). Upstream describes itself as: Full service cloud hosting for the Frappe stack - powers Frappe Cloud.
+
+- **Why it is here:** Saved for reference.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `548bb49` (2026-08-25). Upstream `develop` now has 1717 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/frappe/press).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `182bc07` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+### Other CultureReset branches
+
+These branches on this copy have CultureReset-style names. They are not the default branch and were not reviewed for this README: `cybercheck-main`.
+
+The upstream README follows unchanged.
 
 ---
 
